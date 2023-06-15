@@ -1,0 +1,3 @@
+The data were acquired using the R package ‘tuber’ version 0.9.9 (Gaurav, 2019). A breakdown of these videos including the channel under which they were posted, the date they were posted, the title of the video, and the number of views, likes, dislikes, and comments they received is in Table 1. Table 1 reflects the statistics all videos as of July 16th, 2020, which is the date the data were collected. These videos were specifically chosen because they had the most views out of any videos covering the same incidents. There are a total of seven channels the videos were taken from. 
+
+![](https://github.com/JohnM-Eaton/Sentiment_Analysis_YT_BLM/blob/main/Table1.svg)
